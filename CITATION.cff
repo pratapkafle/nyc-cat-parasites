@@ -17,9 +17,10 @@ date-released: 2026-04-28
 license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
 url: "https://github.com/pratapkafle/nyc-cat-parasites"
+doi: 10.5281/zenodo.19866812
 preferred-citation:
   type: article
-  title: "Zoonotic endoparasites and Toxoplasma gondii seropositivity in free-roaming cats (Felis catus) from New York City, USA"
+  title: "Zoonotic endoparasites and Toxoplasma gondii seropositivity in free-roaming cats (Felis catus) from New York City boroughs"
   authors:
     - family-names: Nguyen
       given-names: Viet Linh
@@ -33,3 +34,6 @@ preferred-citation:
       given-names: Pratap
   journal: "PLOS ONE"
   year: 2026
+  volume: 21
+  issue: 7
+  doi: 10.1371/journal.pone.0351437
