@@ -2,7 +2,7 @@
 
 This repository contains the de-identified data and analysis code accompanying:
 
-> Nguyen V-L, Gurtowski E, Chen J, Rosen M, Kafle P. *Zoonotic endoparasites and Toxoplasma gondii seropositivity in free-roaming cats (Felis catus) from New York City, USA*. PLOS ONE (in revision, 2026). Manuscript ID PONE-D-26-00846.
+> Nguyen V-L, Gurtowski E, Chen J, Rosen M, Kafle P (2026). *Zoonotic endoparasites and Toxoplasma gondii seropositivity in free-roaming cats (Felis catus) from New York City boroughs*. PLOS ONE 21(7): e0351437. https://doi.org/10.1371/journal.pone.0351437
 
 Corresponding author: Pratap Kafle (kafle@rowan.edu), Shreiber School of Veterinary Medicine, Rowan University.
 
@@ -36,7 +36,7 @@ Outputs (Table 1, Table 2) are written to `output/tables/`.
 
 ## Citation
 
-If you use this dataset or code, please cite the published paper and this archive (DOI to be inserted upon Zenodo deposition).
+If you use this dataset or code, please cite the paper (https://doi.org/10.1371/journal.pone.0351437) and the Zenodo archive (https://doi.org/10.5281/zenodo.19866812).
 
 ## License
 
